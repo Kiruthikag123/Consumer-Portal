@@ -1,0 +1,83 @@
+.app-root{display:flex; flex-direction:column; min-height:100vh}
+.header{
+  background:var(--card);
+  padding:12px 16px;
+  border-bottom:1px solid rgba(15,23,42,0.04);
+  display:flex;align-items:center;justify-content:space-between;
+}
+.container{display:flex; gap:var(--gap); padding:20px; max-width:1200px; margin:0 auto; flex:1}
+.nav{
+  width:220px;
+  background:transparent;
+  display:none;
+  flex-direction:column;
+  gap:8px;
+}
+.main{flex:1}
+.footer{
+  padding:12px 16px;
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+  background:transparent;
+  border-top:1px solid rgba(15,23,42,0.03);
+}
+
+/* show nav on larger screens */
+@media(min-width:900px){
+  .nav{display:flex}
+}
+
+/* card */
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:16px;
+  box-shadow:0 6px 16px rgba(2,6,23,0.04);
+}
+
+/* header elements */
+.brand{font-weight:700; color:var(--accent)}
+.header-right{display:flex; gap:8px; align-items:center}
+.input, .select, textarea{
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid rgba(15,23,42,0.06);
+  font-size:14px;
+  background:transparent;
+}
+
+/* Doctor card */
+.doctor-card{display:flex; gap:12px; align-items:center; border-radius:12px; padding:12px; border:1px solid rgba(15,23,42,0.04)}
+.doctor-avatar{width:64px;height:64px;border-radius:10px; background:linear-gradient(135deg,#eafafc,#f0f9ff); display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+.doctor-info .name{font-weight:600}
+.doctor-info .meta{color:var(--muted); font-size:13px}
+
+/* lists */
+.list{display:flex;flex-direction:column; gap:12px}
+
+/* buttons */
+.btn{padding:8px 12px;border-radius:10px;border:none;background:var(--accent);color:white;cursor:pointer}
+.btn--ghost{background:transparent;border:1px solid rgba(15,23,42,0.06);color:var(--text)}
+
+/* responsive grid */
+.grid{display:grid; gap:var(--gap)}
+.grid-cols-3{grid-template-columns:1fr}
+@media(min-width:900px){ .grid-cols-3{grid-template-columns:repeat(3,1fr)} }
+
+/* small utilities */
+.h1{margin:0 0 8px}
+.muted{color:var(--muted)}
+.row{display:flex;gap:12px;align-items:center}
+
+/* forms */
+.form-row{display:grid;gap:8px;margin-bottom:12px}
+.form-inline{display:flex;gap:8px}
+
+/* small screens */
+@media(max-width:899px){
+  .container{padding:12px}
+  .header{padding:12px}
+  .nav{display:none}
+}
