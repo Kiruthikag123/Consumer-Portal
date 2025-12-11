@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 export default function DoctorCard({ doctor }) {
   return (
-    <article className="doctor-card card" role="article" aria-label={`Doctor ${doctor.name}`}>
+    <article className="doctor-card card" aria-label={`Doctor ${doctor.name}`}>
       <div className="doctor-avatar" aria-hidden>
         {doctor.name.split(" ").map((n) => n[0]).slice(0, 2).join("")}
       </div>
